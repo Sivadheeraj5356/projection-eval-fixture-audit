@@ -1,0 +1,3 @@
+{"id":"t-001","prompt":"Given a Python function that reverses a linked list in place, return the time complexity as O(...).","grader":{"type":"exact_match","expected":"O(n)"},"answer":"O(n)","split":"train"}
+{"id":"t-002","prompt":"Read the attached log and return the first HTTP status code that appears after the retry loop.","grader":{"type":"regex","pattern":"^\\d{3}$"},"answer":"503","split":"test"}
+{"id":"t-003","prompt":"A Dockerfile pins no versions. Name the package manager command that installs the locked dependency set.","grader":{"type":"exact_match","expected":"npm ci"},"answer":"npm ci","split":"train"}
